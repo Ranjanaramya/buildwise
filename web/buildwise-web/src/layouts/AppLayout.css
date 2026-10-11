@@ -18,9 +18,9 @@
 .brand__mark {
   width: 40px; height: 40px; display: grid; place-items: center;
   border-radius: 12px;
-  background: var(--gradient-accent); color: var(--color-white);
+  background: var(--gradient-brand); color: var(--color-white);
   font-weight: 800; letter-spacing: -0.02em;
-  box-shadow: 0 6px 14px rgb(224 138 30 / 0.35);
+  box-shadow: 0 6px 14px rgb(21 128 61 / 0.30);
 }
 .brand__name { font-size: var(--font-lg); font-weight: 800; letter-spacing: -0.02em; color: var(--color-white); }
 .brand__tagline { font-size: var(--font-xs); color: rgb(255 255 255 / 0.55); }
@@ -59,7 +59,7 @@
 .app-main {
   min-width: 0;
   background:
-    radial-gradient(1100px 420px at 88% -160px, rgb(224 138 30 / 0.06), transparent 60%),
+    radial-gradient(1100px 420px at 88% -160px, rgb(59 130 246 / 0.08), transparent 60%),
     radial-gradient(900px 380px at 6% -140px, rgb(26 66 112 / 0.05), transparent 60%),
     var(--color-bg);
 }
@@ -69,7 +69,7 @@
   height: 68px;
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
   padding: 0 var(--space-8);
-  background: rgb(255 255 255 / 0.82);
+  background: rgb(230 243 255 / 0.90);
   backdrop-filter: blur(10px) saturate(160%);
   border-bottom: 1px solid var(--color-border);
 }
@@ -81,7 +81,7 @@
   width: 38px; height: 38px; border-radius: 10px;
   border: 1px solid var(--color-border); background: var(--color-white);
   display: grid; place-items: center;
-  cursor: pointer; color: var(--color-primary-800); font-size: var(--font-md);
+  cursor: pointer; color: var(--color-icon); font-size: var(--font-md);
   transition: border-color 150ms var(--ease-out), background-color 150ms var(--ease-out), transform 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
 }
 .icon-button:hover { border-color: var(--color-primary-600); background: var(--color-primary-50); transform: translateY(-1px); box-shadow: var(--shadow-xs); }

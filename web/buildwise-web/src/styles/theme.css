@@ -20,7 +20,9 @@
   --color-info-700: #1d4ed8;
   --color-info-100: #dbeafe;
 
-  --color-bg: #f6f8fb;
+  --color-bg: #e6f3ff;
+  --color-icon: #15803d;
+  --gradient-brand: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
   --color-surface: #ffffff;
   --color-surface-muted: #f7f9fc;
   --color-text: #131a2b;

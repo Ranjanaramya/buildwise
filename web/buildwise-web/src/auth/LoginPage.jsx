@@ -57,7 +57,7 @@ export default function LoginPage() {
             <TextInput label="Email" name="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
             <TextInput label="Password" name="password" type="password" value={password} onChange={(e) => setPassword(e.target.value)} required />
             {error && <span className="field__error">{error}</span>}
-            <Button type="submit" disabled={loading}>{loading ? 'Signing in…' : 'Sign in'}</Button>
+            <Button type="submit" className="auth-sign-in" disabled={loading}>{loading ? 'Signing in…' : 'Sign in'}</Button>
           </form>
         </Card>
 
